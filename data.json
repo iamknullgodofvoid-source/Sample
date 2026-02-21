@@ -1,0 +1,32 @@
+{
+    {
+        "name" : "Rahul",
+        "age" : 25,
+        "city" : "New York",
+        "skills" : ["C++", "Python", "JavaScript"]
+    },
+    {
+        "name" : "Anita",
+        "age" : 30,
+        "city" : "Los Angeles",
+        "skills" : ["Java", "C#", "Ruby"]
+    },
+    {
+        "name" : "Suresh",
+        "age" : 28,
+        "city" : "Chicago",
+        "skills" : ["Go", "Rust", "Swift"]
+    },
+    {
+        "name" : "Priya",
+        "age" : 22,
+        "city" : "San Francisco",
+        "skills" : ["PHP", "Perl", "Scala"]
+    },
+    {
+        "name" : "Vikram",
+        "age" : 35,
+        "city" : "Seattle",
+        "skills" : ["Kotlin", "Dart", "TypeScript"]
+    }
+}

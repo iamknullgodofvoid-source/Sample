@@ -1,0 +1,27 @@
+# Basic Server Setup Instructions
+
+1. npm i 
+2. put mongodb connection string in .env file
+3. npm start
+
+# API Endpoints
+- POST /api/users - Create a new user
+- GET /api/users - Get all users
+- GET /api/users/:id - Get a single user by ID
+- PUT /api/users/:id - Update a user by ID
+- DELETE /api/users/:id - Delete a user by ID
+
+# Scripts
+- "start": "node --watch src/index.js" - Starts the server with auto-restart on file changes
+
+
+# Project Structure
+- index.js -> main entry point, sets up Express app, connects to DB, and defines routes
+- db.js -> handles MongoDB connection using Mongoose
+- routes/index.route.js -> defines API routes and connects them to controllers
+- controllers/user.controller.js -> contains logic for handling user-related operations (CRUD and stats)
+- services/user.service.js -> contains business logic for user operations
+- models/user.model.js -> defines the Mongoose schema and model for User
+- .env -> environment variables for configuration (e.g., PORT, MONGO_URI)
+- repositories/user.repository.js -> handles direct database interactions for User model
+
